@@ -8,7 +8,7 @@ Built by **Albright Ndamati** — Medical Doctor and Data Engineer
 
 ## Why I Built This
 
-As a medical graduate from Nigeria, I've seen firsthand how poor health data infrastructure affects healthcare delivery across Africa. This project combines my clinical background with data engineering skills to build a system that makes African health metrics accessible, clean, and queryable.
+As a medical graduate, I've seen firsthand how poor health data infrastructure affects healthcare delivery across Africa. This project combines my clinical background with data engineering skills to build a system that makes African health metrics accessible, clean, and queryable.
 
 This project is also foundational to **DAAL** — my preventive digital health platform for Africa.
 
